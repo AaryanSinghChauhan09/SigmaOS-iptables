@@ -1,0 +1,26 @@
+# ---
+# schema: .sigmaos-component JSON schema
+# ---
+
+[component]
+name = "sigmaos-iptables"
+kind = "system_tool"
+version = "0.1.0"
+format = "bash"
+id = "sigmaos-iptables"
+license = "GPL-3.0-or-later"
+description = "Firewall manager — nftables preferred, iptables fallback; --yes-gated mutations."
+
+[component.metadata]
+category = "sigmaos"
+branch = "main"
+docs = "github-wiki"
+
+[contract]
+provides = ["networking"]
+depends_on = []
+
+[maturity]
+status = "Stable"
+test_evidence = "bash -n clean; live nftables backend verified"
+next_milestone = ""
