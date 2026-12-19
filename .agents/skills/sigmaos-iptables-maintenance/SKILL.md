@@ -1,6 +1,6 @@
 ---
 name: sigmaos-iptables-maintenance
-description: Maintain SigmaOS-iptables (sigmaos): Firewall manager — nftables preferred, iptables fallback; --yes-gated mutations.
+description: "Maintain SigmaOS-iptables (sigmaos): Firewall manager — nftables preferred, iptables fallback; --yes-gated mutations."
 ---
 
 # SigmaOS-iptables Maintenance & Parity Skill
