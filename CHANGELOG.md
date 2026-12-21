@@ -1,12 +1,11 @@
 # Changelog
 
-All notable changes to `SigmaOS-iptables` are documented in this file.
-
-The format is based on Keep a Changelog, and this project adheres to
-Semantic Versioning for its component contract.
-
-## [Unreleased]
+## Unreleased
 
 ### Added
 
-- Initial SigmaOS component implementation: Firewall manager — nftables preferred, iptables fallback; --yes-gated mutations.
+- initial iptables component (2026-12-06, `99fa685`)
+
+### Changed
+
+- tools-sigmaos.sh: replace stub with working interconnect tool (2026-12-08, `e304ccd`)
