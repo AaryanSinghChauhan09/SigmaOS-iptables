@@ -3,7 +3,7 @@ name = "sigmaos-iptables"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component: SigmaOS-iptables"
+description = "Firewall manager â nftables preferred, iptables fallback; --yes-gated mutations."
 [[bin]]
 name = "sigmaos-iptables"
 path = "src/main.rs"
